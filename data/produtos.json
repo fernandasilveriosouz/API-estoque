@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "nome": "Nootbook",
+        "descricao": "Nootbook Dell Inspiron 15 polegadas",
+        "preco": 2500.00,
+        "quantidade": 15,
+        "categoria": "Tech"
+    },
+    {
+        "id": 2,
+        "nome": "Mouse sem fio",
+        "descricao": "Mouse optico sem fio 2.4GHz'",
+        "preco": 89.90,
+        "quantidade": 40,
+        "categoria": "periféricos"
+    },
+    {
+        "id": 3,
+        "nome": "Teclado mecânico",
+        "descricao": "Teclado mecânico RGB ABNT2",
+        "preco": 349.00,
+        "quantidade": 20,   
+        "categoria": "periféricos"
+    }
+]
